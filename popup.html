@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<style>
+  body {
+    font-family: -apple-system, "Segoe UI", sans-serif;
+    width: 280px;
+    padding: 16px;
+    margin: 0;
+  }
+  h3 { font-size: 15px; margin: 0 0 12px; }
+  label { font-size: 12px; color: #666; display: block; margin-bottom: 4px; }
+  input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 13px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+  }
+  button {
+    width: 100%;
+    padding: 10px;
+    background: #0071e3;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .status {
+    font-size: 12px;
+    margin-top: 8px;
+    text-align: center;
+    color: #34c759;
+    min-height: 16px;
+  }
+  .hint {
+    font-size: 11px;
+    color: #999;
+    margin-top: 10px;
+    line-height: 1.4;
+  }
+</style>
+</head>
+<body>
+  <h3>Настройки JP AI Helper</h3>
+  <label>Groq API ключ</label>
+  <input type="password" id="apiKey" placeholder="gsk_...">
+  <button id="save">Сохранить</button>
+  <div class="status" id="status"></div>
+  <div class="hint">
+    Получить бесплатный ключ: console.groq.com/keys → Create API Key.<br>
+    Ключ хранится только локально в вашем браузере.
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
